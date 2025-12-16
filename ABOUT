@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LATIHAN GIT</title>
+  </head>
+  <body>
+    <h1>PT SEJAHTERA</h1>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum, ipsam
+      obcaecati voluptates vel quibusdam maxime, soluta in adipisci ex doloribus
+      tenetur cumque? Impedit voluptate quasi veritatis, reprehenderit assumenda
+      esse quos.
+    </p>
+    <h2>Belajar Git</h2>
+    <h3>jangan</h3>
+    <p>
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi corrupti
+      ipsam, hic totam minus omnis maiores voluptatem aperiam dicta. Harum
+      consequatur fugiat repudiandae porro non cupiditate quo repellendus
+      facilis deserunt! Laborum assumenda minima maxime veritatis quis, officiis
+      cupiditate possimus sunt, recusandae commodi aut sequi fugit tempore?
+      Quisquam quasi aliquam voluptate recusandae aliquid praesentium, aperiam
+      et sit exercitationem natus fugiat vitae.
+    </p>
+    <div>ini halaman about.</div>
+  </body>
+</html>
